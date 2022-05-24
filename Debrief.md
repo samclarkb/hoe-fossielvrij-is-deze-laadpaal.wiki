@@ -35,9 +35,26 @@ De Green Caravan heeft een datamodel ontwikkeld waarin energie-opwekking en -han
 Ontwerp en ontwikkel een web applicatie die inzicht geeft in het gebruik van fossiele brandstoffen voor laadsessies van elektrische auto's
 
 ### Oplevering
+Uiterlijk donderdag 23 juni lever ik een zip van het volledige project in op DLO.
+
+Voorwaarden:
+- Project staat op Github
+- Een zip van het project staat op DLO
+- Er is een live demo van het project beschikbaar 
+- Er is een uitgebreide documentatie aanwezig (wiki & Read.me)
 
 ### Randvoorwaarden
+Voor vragen kunnen we terecht bij Tom en Viktor en alle communicatie met hen gaat via Slack. De studenten werken thuis of op school aan het project. We hebben vier meetings gepland, waar we de voortgang van het project met elkaar bespreken. Deze meetings vinden allemaal plaats in het kantoor van De Voorhoede in Amsterdam. 
+
+Data van de meetings:
+- maandag 30 mei
+- vrijdag 3 juni
+- vrijdag 10 juni
+- vrijdag 17 juni
+
 
 ### Gebruikers van het eindresultaat
+Eigenaren van elektrische auto's die inzicht willen in de duurzaamheid van een individuele laadpaal.
 
 ### Relatie met andere projecten
+N.V.T.
