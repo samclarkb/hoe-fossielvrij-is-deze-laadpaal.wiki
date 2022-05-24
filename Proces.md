@@ -1,3 +1,1 @@
-# Proces
-
 ## Week 1
