@@ -8,6 +8,12 @@
 
 ### Achtergrondinformatie
 
+*De voorhoede:*
+De Voorhoede is een digital agency die web apps, websites, prototypes, tools, integraties maken. Ze onderzoeken en adviseren, helpen en sturen. Ze bouwen, testen, evalueren, trainen, coachen, leiden. We zaaien kennis, expertise, enthousiasme. En oogsten. Bewondering, vooral. De voorhoede heeft twee kantoren, een in Amsterdam en een in Delft.
+
+*Green Caravan:*
+Green Caravan is een bedrijf die als missie heeft om alle elektrische voertuigen CO2 neutraal te laten rijden en fossiel-vrij laden de norm te maken. Dit doen wij door het aanbieden van smart-charging diensten en fossielvrije laadoplossingen.
+
 ### Opdrachtomschrijving
 Ontwerp en ontwikkel een web applicatie die inzicht geeft in het gebruik van fossiele brandstoffen voor laadsessies van elektrische auto's
 
