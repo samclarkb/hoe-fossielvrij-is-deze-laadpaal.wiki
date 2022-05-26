@@ -5,4 +5,4 @@ We kregen de keuze uit vier verschillende user scenario's. Uit de vier opties he
 
 Nadat ik voor mezelf had vastgesteld wat ik wilde gaan doen, kon ik beginnen met het maken van de eerste schetsen. Ik heb drie schermen getekend. Deze schermen geven mij houvast tijdens het programmeren en over twee werkdagen hebben we alweer de volgende meeting, dus vind ik het fijn om dan iets te kunnen laten zien.
 
-<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/wireframeMeesterproef.jpg' width='1000px' />
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/wireframeMeesterproef.jpg' width='1000px' />
