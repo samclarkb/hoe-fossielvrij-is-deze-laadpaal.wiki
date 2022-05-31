@@ -6,3 +6,11 @@ We kregen de keuze uit vier verschillende user scenario's. Uit de vier opties he
 Nadat ik voor mezelf had vastgesteld wat ik wilde gaan doen, kon ik beginnen met het maken van de eerste schetsen. Ik heb drie schermen getekend. Deze schermen geven mij houvast tijdens het programmeren en over twee werkdagen hebben we alweer de volgende meeting, dus vind ik het fijn om dan iets te kunnen laten zien.
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/wireframeMeesterproef.jpg' width='1000px' />
+
+Ik ben best een tijdje bezig geweest om de map de volledige hoogte van het scherm mee te geven. Het eerste wat in me opkwam is om de height op 100vh te zetten en om de breedte op 100vw te zetten. Alleen had dit helaas geen invloed op het uiterlijk van de map. Na een tijdje kwam ik erachter dat er op de map inline CSS werd toegepast. Na de onderstaande inline CSS weg te halen, is het mij gelukt om de map de volledige hoogte van het scherm te geven.
+
+```js
+<div id="map" style="width: 400px; height: 300px"></div>
+```
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/heightBug.png' width='250px' />
