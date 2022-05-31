@@ -5,7 +5,7 @@ We kregen de keuze uit vier verschillende user scenario's. Uit de vier opties he
 
 Nadat ik voor mezelf had vastgesteld wat ik wilde gaan doen, kon ik beginnen met het maken van de eerste schetsen. Ik heb drie schermen getekend. Deze schermen geven mij houvast tijdens het programmeren en over twee werkdagen hebben we alweer de volgende meeting, dus vind ik het fijn om dan iets te kunnen laten zien.
 
-<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/wireframeMeesterproef.jpg' width='1000px' />
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/wireframeMeesterproef.jpg' width='750px' />
 
 Ik ben best een tijdje bezig geweest om de map de volledige hoogte van het scherm mee te geven. Het eerste wat in me opkwam is om de height op 100vh te zetten en om de breedte op 100vw te zetten. Alleen had dit helaas geen invloed op het uiterlijk van de map. Na een tijdje kwam ik erachter dat er op de map inline CSS werd toegepast. Na de onderstaande inline CSS weg te halen, is het mij gelukt om de map de volledige hoogte van het scherm te geven.
 
@@ -41,5 +41,22 @@ const setupMap = center => {
 	})
 }
 ```
+Het leek mij ook erg waardevol om aan de gebruiker te laten zien waar hij/zij zich op het moment bevindt. In de documentatie van MapBox staat duidelijk beschreven wat je moet doen om deze functie toe te passen. Voordat de bovenstaande code zijn werk deed, was ik ook weer een kwartier verder. Er stond een z-index van -1 op het _map_ element waardoor je niet op de button kon klikken. Gelukkig kwam ik hier naar een tijdje achter en heb ik het opgelost door de z-index van -1 weg te halen. Vervolgens heb ik een z-index van 1 op de zoekbalk gezet, zodat deze voor de map komt te staan .
+
+
+```js
+map.addControl(new mapboxgl.GeolocateControl({
+	positionOptions: {
+		enableHighAccuracy: true,
+	},
+	// When active the map will receive updates to the device's location as it changes.
+	trackUserLocation: true,
+	// Draw an arrow next to the location dot to indicate which direction the device is heading.
+	showUserHeading: true,
+})
+)
+```
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/currentLocation.png' width='250px' />
 
 
