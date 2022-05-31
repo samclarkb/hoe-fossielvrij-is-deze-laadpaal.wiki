@@ -13,13 +13,10 @@ Ik ben best een tijdje bezig geweest om de map de volledige hoogte van het scher
 <div id="map" style="width: 400px; height: 300px"></div>
 ```
 
-<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/heightBug.png' width='250px' />
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/heightBug.png' width='250px' height='400px'/> <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/greenCaravanStyling.png' width='250px' height='400px'/>
 
 
 Om de app een leuk en niet te standaard uiterlijk te geven heb ik de kleuren van Green Caravan toegepast op de map. Ik heb de RGBA codes van de kleuren die op de website van Green Caravan staan overgenomen. Met studio.mapbox kan je heel gemakkelijk een custom style aanbrengen aan de map. Je kunt bijvoorbeeld per element aangeven welke kleur deze moet hebben.
-
-<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/greenCaravanStyling.png' width='250px' />
-
 
 
 ```js
