@@ -41,7 +41,7 @@ const setupMap = center => {
 	})
 }
 ```
-Het leek mij ook erg waardevol om aan de gebruiker te laten zien waar hij/zij zich op het moment bevindt. In de documentatie van MapBox staat duidelijk beschreven wat je moet doen om deze functie toe te passen. Voordat de bovenstaande code zijn werk deed, was ik ook weer een kwartier verder. Er stond een z-index van -1 op het _map_ element waardoor je niet op de button kon klikken. Gelukkig kwam ik hier naar een tijdje achter en heb ik het opgelost door de z-index van -1 weg te halen. Vervolgens heb ik een z-index van 1 op de zoekbalk gezet, zodat deze voor de map komt te staan .
+Het leek mij ook erg waardevol om aan de gebruiker te laten zien waar hij/zij zich op het moment bevindt. In de documentatie van MapBox staat duidelijk beschreven wat je moet doen om deze functie toe te passen. Voordat de bovenstaande code zijn werk deed, was ik ook weer een kwartier verder. Er stond een z-index van -1 op het _map_ element waardoor je niet op de button kon klikken. Gelukkig kwam ik hier naar een tijdje achter en heb ik het opgelost door de z-index van -1 weg te halen. Vervolgens heb ik een z-index van 1 op de zoekbalk gezet, zodat deze voor de map komt te staan.
 
 
 ```js
@@ -58,5 +58,9 @@ map.addControl(new mapboxgl.GeolocateControl({
 ```
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/currentLocation.png' width='250px' />
+
+De icoontjes die ik uiteindelijk wil tonen in de applicatie moet duidelijk zijn voor de gebruiker. Daarom wil ik de app voorzien van een legenda en eventueel een uitleg van de applicatie. Deze informatie wil ik weergeven in een popup die de gebruiker te alle tijden kan bekijken. Op de plek waar nu 'hallo daar' staat, wil ik uiteindelijk een legenda plaatsen. Ik heb de popup gemaakt door eventlisteners toe te voegen op de buttons. op het click event wordt de class _show_ aangeroepen en wanneer er op het kruisje wordt geklikt wordt deze class verwijderd. de _show_ class zet de popup op opacity 100, terwijl deze bij default op 0 staat.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popup.png' width='250px' />
 
 
