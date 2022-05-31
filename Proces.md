@@ -14,3 +14,35 @@ Ik ben best een tijdje bezig geweest om de map de volledige hoogte van het scher
 ```
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/heightBug.png' width='250px' />
+
+
+Om de app een leuk en niet te standaard uiterlijk te geven heb ik de kleuren van Green Caravan toegepast op de map. Ik heb de RGBA codes van de kleuren die op de website van Green Caravan staan overgenomen. Met studio.mapbox kan je heel gemakkelijk een custom style aanbrengen aan de map. Je kunt bijvoorbeeld per element aangeven welke kleur deze moet hebben.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/greenCaravanStyling.png' width='250px' />
+
+
+
+```js
+const succesLocation = position => {
+	setupMap([position.coords.longitude, position.coords.latitude])
+}
+
+const errorLocation = () => {
+	setupMap([-2.24, 53.48])
+}
+
+navigator.geolocation.getCurrentPosition(succesLocation, errorLocation, {
+	enableHighAccuracy: true,
+})
+
+const setupMap = center => {
+	const map = new mapboxgl.Map({
+		container: 'map',
+		style: 'mapbox://styles/samclarkb/cl3tx4jtp003x14ny7qk1yfs3', // refers to my custom styling
+		center: center,
+		zoom: 12,
+	})
+}
+```
+
+
