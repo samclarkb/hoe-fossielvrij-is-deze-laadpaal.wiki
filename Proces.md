@@ -71,7 +71,29 @@ Vlak voor de meeting met de Voorhoede kreeg ik een foutmelding, waardoor ik mijn
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/navigatorError.png' width='750px' />
 
 ## Week 3 
-Vanwege Pinksteren begon deze week op een dinsdag. Naar mijn idee had ik dinsdag met Daan afgesproken, maar helaas is hij vandaag niet op komen dagen. Zelf ben ik ook niet uit de error gekomen, dus heb ik Lotte geholpen met haar project. We hebben samen functies geschreven die ik ook kan en wil gebruiken voor mijn eigen project. Het was geen verloren dag, maar ik ben helaas niet echt opgeschoten met mijn eigen project.
+Vanwege Pinksteren begon deze week op een dinsdag. Ik met Daan afgesproken, maar helaas kwam hij redelijk laat waardoor ik een best lange tijd vast liep. Zelf ben ik ook niet uit de error gekomen, dus heb ik Lotte geholpen met haar project. We hebben samen functies geschreven die ik ook kan en wil gebruiken voor mijn eigen project. Het was geen verloren dag, maar ik ben niet veel opgeschoten met mijn eigen project. Gelukkig is het wel gelukt om de error te verhelpen. Uiteindelijk heb ik een oude commit gepakt en toe deed de app het op magische wijze. Ik heb geen idee wat de issue was, maar ik ben blij dat ik verder ben.
+
+Vervolgens is het is me gelukt om de geolocation van de gebruiker vanaf de client naar de server te sturen. De onderstaande code laat zien hoe ik dat doe. door middel van een post request op de client verstuur ik de geolocation van de user naar de server.
+
+```js
+        let lat = position.coords.latitude // coordinates of the user
+	let lon = position.coords.longitude // coordinates of the user
+	const data = { lat, lon }
+
+	const options = {
+		method: 'POST', // post method for posting data to the server
+		headers: { 'Content-type': 'application/json' },
+		body: JSON.stringify(data),
+	}
+	fetch('/', options)
+```
+
+``` js
+app.post('/', (req, res) => {
+	console.log(req.body)
+})
+```
+
 
 
 
