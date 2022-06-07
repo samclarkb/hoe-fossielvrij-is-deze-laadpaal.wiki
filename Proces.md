@@ -88,11 +88,15 @@ Vervolgens is het is me gelukt om de geolocation van de gebruiker vanaf de clien
 	fetch('/', options)
 ```
 
+Server side:
+
 ``` js
 app.post('/', (req, res) => {
 	console.log(req.body)
 })
 ```
+
+De volgende stap is om de locaties van de laadpalen te plotten op de map.
 
 
 
