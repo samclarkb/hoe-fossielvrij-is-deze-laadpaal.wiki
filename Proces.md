@@ -63,4 +63,13 @@ De icoontjes die ik uiteindelijk wil tonen in de applicatie moet duidelijk zijn 
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popup.png' width='250px' />
 
+De volgende stap is om de locaties van alle laadpaal binnen een bepaalde radius te plotten op de kaart. Hiervoor heb ik de geolocation van de gebruiker nodig op de server. Ik moet dus een manier vinden om de geolocation vanaf de client naar de server te sturen.
+
+Vlak voor de meeting met de Voorhoede kreeg ik een foutmelding, waardoor ik mijn prototype niet kon laten zien. Na, voor mijn gevoel alles, geprobeerd te hebben om de error te verhelpen, heb ik Daan (student assistent) een bericht gestuurd met de vraag of hij me erbij kan helpen. We hebben afgesproken om er dinsdag 7 juni samen naar te kijken.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/navigatorError.png' width='750px' />
+
+## Week 3 
+
+
 
