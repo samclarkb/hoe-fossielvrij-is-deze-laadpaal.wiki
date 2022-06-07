@@ -7,6 +7,7 @@ Nadat ik voor mezelf had vastgesteld wat ik wilde gaan doen, kon ik beginnen met
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/wireframeMeesterproef.jpg' width='750px' />
 
+## Week 2
 Ik ben best een tijdje bezig geweest om de map de volledige hoogte van het scherm mee te geven. Het eerste wat in me opkwam is om de height op 100vh te zetten en om de breedte op 100vw te zetten. Alleen had dit helaas geen invloed op het uiterlijk van de map. Na een tijdje kwam ik erachter dat er op de map inline CSS werd toegepast. Na de onderstaande inline CSS weg te halen, is het mij gelukt om de map de volledige hoogte van het scherm te geven.
 
 ```js
