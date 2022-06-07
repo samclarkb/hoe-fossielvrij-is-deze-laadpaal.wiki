@@ -71,6 +71,7 @@ Vlak voor de meeting met de Voorhoede kreeg ik een foutmelding, waardoor ik mijn
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/navigatorError.png' width='750px' />
 
 ## Week 3 
+Vanwege Pinksteren begon deze week op een dinsdag. Naar mijn idee had ik dinsdag met Daan afgesproken, maar helaas is hij vandaag niet op komen dagen. Zelf ben ik ook niet uit de error gekomen, dus heb ik Lotte geholpen met haar project. We hebben samen functies geschreven die ik ook kan en wil gebruiken voor mijn eigen project. Het was geen verloren dag, maar ik ben helaas niet echt opgeschoten met mijn eigen project.
 
 
 
