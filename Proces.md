@@ -98,6 +98,7 @@ app.post('/', (req, res) => {
 
 De volgende stap is om de data van alle laadpalen in de buurt van de gebruiker op te halen. Het is de bedoeling dat ik deze data vervolgens weer naar de client verstuur zodat ik de locaties van de laadpalen kan weergeven. Ik heb de data van de laadpalen binnen gehaald door middel van een fetch op de server. De reden dat ik twee keer naar lon en twee keer naar lat refereer, is zodat ik een gebied kan maken waar ik alle laadpalen laat zien. Door bij iedere lat en iedere lon één keer - 0.02 en één keer + 0.02 toe te passen, creëer ik een gebied. 
 
+``` js
 app.post('/', async (req, res) => {
 	let lat = req.body.lat
 	let lon = req.body.lon
@@ -120,6 +121,9 @@ app.post('/', async (req, res) => {
 		res.json({ error })
 	}
 })
+```
+
+Nu moet ik deze data naar de client verzenden. 
 
 
 
