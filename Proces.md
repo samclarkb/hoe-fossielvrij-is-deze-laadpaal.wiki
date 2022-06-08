@@ -123,8 +123,24 @@ app.post('/', async (req, res) => {
 })
 ```
 
-Nu moet ik deze data naar de client verzenden. 
+Nu moet ik deze data naar de client verzenden. Ik heb eerst geprobeerd om de data op te halen door middel van GET request vanaf de client naar de server. Ik heb dat geprobeerd met de onderstaande code. Helaas werkte dit niet. Als resultaat kreeg te zien data data undefined was.
 
+```js
+fetch('/', {
+	method: 'GET',
+	headers: {
+		'Content-Type': 'application/json',
+	},
+	body: JSON.stringify(data),
+})
+```
+
+Het is me eindelijk gelukt op de data naar de client te verzenden. Het enige probleem waar ik nu tegen aanloop is dat de data alleen verzonden wordt, wanneer ik statische coordinaten invul. Wanneer ik de lat en long van de gebruiker meegeef, krijg ik een lege array terug. Ik geef de data mee op de onderstaande manier. Het gekke van alles is dat ik via een console log de coördinaten van de gebruiker wel te zien krijg.
+
+```js
+let lat = req.body.lat
+let long = req.body.long
+```
 
 
 
