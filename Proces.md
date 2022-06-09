@@ -142,5 +142,14 @@ let lat = req.body.lat
 let long = req.body.long
 ```
 
+Ik wil dat de gebruiker zijn eigen locatie gelijk te zien krijgt wanneer hij/zij de app opent. Dit heb ik gedaan door de _map_ variable globaal te maken, zodat ik hem overal kan aanspreken. Vervolgens heb ik hier de functie .flyTo op toegepast. Deze functie zorgt ervoor dat de app vliegt naar de huidige locatie van de gebruiker. In eerste instantie vloog de app helemaal naar de oceaan en ik begreep niet waarom. Na tijdje gekeken te hebben kwam ik erachter dat ik eerst  de latitude aanriep i.p.v. de longitude.
+
+```js
+map.flyTo({
+		center: [long, lat],
+		speed: 1,
+	})
+```
+
 
 
