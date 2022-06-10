@@ -151,5 +151,7 @@ map.flyTo({
 	})
 ```
 
+Ik weet nu eindelijk wat er mis gaat, ik weet alleen niet hoe ik het moet oplossen. Bij de tweede fetch op client heeft de promise nog geen toegang tot de coördinaten. Hij voert dus een functie uit terwijl er nog geen response is van de server. Ik moet dus een manier vinden dat de functie wacht met uitvoeren totdat het een response heeft gekregen van de server. Op het moment zit ik te denken aan async await, maar daar moet ik even onderzoek naar doen.
+
 
 
