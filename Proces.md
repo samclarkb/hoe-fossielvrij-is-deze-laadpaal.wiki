@@ -153,5 +153,24 @@ map.flyTo({
 
 Ik weet nu eindelijk wat er mis gaat, ik weet alleen niet hoe ik het moet oplossen. Bij de tweede fetch op client heeft de promise nog geen toegang tot de coördinaten. Hij voert dus een functie uit terwijl er nog geen response is van de server. Ik moet dus een manier vinden dat de functie wacht met uitvoeren totdat het een response heeft gekregen van de server. Op het moment zit ik te denken aan async await, maar daar moet ik even onderzoek naar doen.
 
+## Week 4
+Vorige week vrijdag heb ik besloten om het concept lichtelijk aan te passen om te voorkomen dat Koen, Lotte en ik alle drie hetzelfde werk leveren. Ik ben van plan om twee soorten filters te gaan maken. Eén filter laat de duurzaamheid van de laadpalen zien ten opzichte van elkaar. Deze filter is bedoeld voor gebruikers die geen tijd hebben om te wachten en onmiddellijk de meest duurzame laadpaal willen bereiken. De andere filter geeft de duurzaamheid weer op basis van een absolute schaal. Zo ziet de gebruiker of het een goed moment is om te laden of niet. Het idee is om gebruikers die in staat zijn om te wachten met laden van hun auto, te motiveren om het beste moment uit te kiezen.
+
+Vorige week vrijdag had ik al een poging gedaan om de markers op de map te customizen. Ik wil de punaises veranderen in charging icons. Het was me afgelopen vrijdag niet gelukt, maar vandaag (maandag) gelukkig wel. voor ieder element maak ik een div aan, waaraan ik de classname van _marker_ mee geef. Deze class refereert naar een CSS class die de van de marker aanpast. Door er een background image aan mee te geven, heb ik ervoor gezorgd dat de punaise is veranderd in een oplaad icoon. 
+
+```js
+const charger = document.createElement('div')
+charger.classList.add('marker')
+
+const marker = new mapboxgl.Marker(charger, {
+      scale: 0.9,
+})
+```
+
+De default kleur van het icoontje is nu groen, maar dat is natuurlijk niet de bedoeling. De volgende stap is om de absolute schaal maken. 
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/chargingIcon.png' width='250px' />
+
+
 
 
