@@ -171,6 +171,10 @@ De default kleur van het icoontje is nu groen, maar dat is natuurlijk niet de be
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/chargingIcon.png' width='250px' />
 
+Voordat ik de de schaal ben gaan maken heb ik de legenda 'afgemaakt'. ik heb de icoontjes met behulp van Inkscape gemaakt. Ik heb een groen, oranje en rood icoontje gemaakt om de mate van duurzaamheid aan te geven. De benaming/schaal die erachter staat wordt nog gedetailleerder, maar daar moet ik nog even over na denken. Ik denk dat ik tijdens de design review ga vragen wat een betere vervanger is. En het grijze icoontje heb ik gemaakt om aan te geven welke laadpalen er niet beschikbaar zijn.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupNew.png' width='250px' />
+
 
 
 
