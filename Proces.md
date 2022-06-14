@@ -222,6 +222,14 @@ Over hoe de inhoud wordt weergegeven binnen de popup was ik nog niet tevreden. I
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupChargerNewStyle.png' width='350px' />
 
+In het gesprek van gister gaf Koop aan dat ik me ook bezig moet houden met verschillende states van de app. Ik ben begonnen met het toevoegen van een loading state. Wanneer de gebruiker de app opent ziet hij/zij een loader, omdat het een tijdje duurt voordat de gebruiker naar zijn/haar locatie wordt genavigeerd in de map. Op deze manier is het duidelijk dat de gebruiker eventjes moet wachten voordat hij/zij de app kan gebruiken. Ik heb de onderstaande regel na de functie map.flyto() gezet. Hiermee zeg ik dat de loader onzichtbaar moet zijn nadat de gebruiker naar zijn/haar locatie wordt genavigeerd.
+
+``` js
+loading.style.display = 'none'
+```
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/loadingState.png' width='300px' />
+
 
 
 
