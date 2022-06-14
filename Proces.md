@@ -230,6 +230,19 @@ loading.style.display = 'none'
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/loadingState.png' width='300px' />
 
+Ik liep een beetje vast op hoe ik de co2 uitstoot van iedere laadpaal ga weergeven. Wegens deze reden ben ik me even gaan focussen op iets anders en vraag ik morgen, tijdens de design review, om hulp. Mapbox heeft een functie die de gebruiker in staat stelt om locaties op te zoeken via een search bar. Ik heb het geïmplementeerd door de documentatie van Mapbox te volgen. In deze documentatie staat dat je de onderstaande code aan je project moet toevoegen om de functie aan je project te koppelen. Helaas ging dit niet gelijk goed.
+
+```js
+map.addControl(
+	new MapboxGeocoder({
+		accessToken: mapboxgl.accessToken,
+		mapboxgl: mapboxgl,
+	})
+)
+```
+
+Na een tijdje kwam ik erachter dat ik de functie ook in de head moest toevoegen om hem werkend te krijgen. Ik heb de volgende regel code toegevoegd aan de head: ```	<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.min.js"></script> ``` 
+
 
 
 
