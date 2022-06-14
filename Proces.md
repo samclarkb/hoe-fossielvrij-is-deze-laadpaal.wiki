@@ -212,7 +212,7 @@ Hierna heb ik het uiterlijk van de popup veranderd. Het zijn kleine aanpassingen
 }
 ```
 
-Over hoe de inhoud wordt weergegeven binnen de popup was ik nog niet tevreden. Ik heb meer witruimte en contrast toegepast, zodat de inhoud makkelijker te lezen is. En om het wat op te vrolijker heb ik er een icoontje aan toegevoegd. De volgende stap is het kloppend maken van de data die zich in de popup bevindt.
+Over hoe de inhoud wordt weergegeven binnen de popup was ik nog niet tevreden. Ik heb meer witruimte en contrast toegepast, zodat de inhoud makkelijker te lezen is. En om het wat op te vrolijker heb ik er een icoontje aan toegevoegd. De volgende stap is het kloppend maken van de data die zich in de popup bevindt. Hij geeft nu overal available weer, terwijl sommige laadpalen grijs zijn. En de uitstoot van de laadpaal wordt ook nog niet weergegeven.
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupChargerNewStyle.png' width='350px' />
 
