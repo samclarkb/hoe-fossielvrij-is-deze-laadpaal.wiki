@@ -204,11 +204,17 @@ Hierna heb ik het uiterlijk van de popup veranderd. Het zijn kleine aanpassingen
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupBefore.png' width='200px' /><img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupAfter.png' width='200px' />
 
 ``` CSS
-.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip,
-.mapboxgl-popup-anchor-top .mapboxgl-popup-tip,
-.mapboxgl-popup-anchor-right .mapboxgl-popup-tip,
-.mapboxgl-popup-anchor-left .mapboxgl-popup-tip {
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip {
 	border-top-color: rgba(6, 15, 81, 100);
+}
+.mapboxgl-popup-anchor-top .mapboxgl-popup-tip {
+	border-bottom-color: rgba(6, 15, 81, 100);
+}
+.mapboxgl-popup-anchor-right .mapboxgl-popup-tip {
+	border-left-color: rgba(6, 15, 81, 100);
+}
+.mapboxgl-popup-anchor-left .mapboxgl-popup-tip {
+	border-right-color: rgba(6, 15, 81, 100);
 }
 ```
 
