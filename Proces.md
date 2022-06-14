@@ -241,7 +241,9 @@ map.addControl(
 )
 ```
 
-Na een tijdje kwam ik erachter dat ik de functie ook in de head moest toevoegen om hem werkend te krijgen. Ik heb de volgende regel code toegevoegd aan de head: ```	<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.min.js"></script> ``` 
+Na een tijdje kwam ik erachter dat ik de functie ook in de head moest toevoegen om hem werkend te krijgen. Ik heb de volgende regel code toegevoegd aan de head: ```	<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.min.js"></script> ```. De searchbar werkt nu in principe. De volgende stap is om bij de gekozen locatie ook de beschikbare laadpalen te laten zien. 
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/searchBar.png' width='300px' />
 
 
 
