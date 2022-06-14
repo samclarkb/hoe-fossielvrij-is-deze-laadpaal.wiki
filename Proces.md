@@ -199,6 +199,19 @@ data.shift() // removes the first object out of an array
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/occupiedCharger.png' width='250px' />
 
+Hierna heb ik het uiterlijk van de popup veranderd. Het zijn kleine aanpassingen die het naar mijn mening net wat mooier maken. Mijn doel was vooral om het pijltje dezelfde kleur te laten hebben als de popup zelf. Ik ben door inspect te gebruiken in de browser, erachter gekomen welke klas ik moest aanspreken om het uiterlijk van het pijltje aan te passen. De linker afbeelding is een foto van vóór de aanpassing en de rechter is een foto van na de aanpassing.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupBefore.png' width='200px' /><img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupAfter.png' width='200px' />
+
+``` CSS
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-right .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-left .mapboxgl-popup-tip {
+	border-top-color: rgba(6, 15, 81, 100);
+}
+```
+
 
 
 
