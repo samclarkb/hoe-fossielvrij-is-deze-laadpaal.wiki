@@ -175,7 +175,7 @@ Voordat ik de de schaal ben gaan maken heb ik de legenda 'afgemaakt'. ik heb de 
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupNew.png' width='250px' />
 
-Op dinsdag ben ik begonnen met het proberen te laten weergeven of een laadpaal beschikbaar is of niet. In eerste instantie heb ik de onderstaande code in de foreach gezet. Het leek mij logisch dat dit stukje zou werken, maar helaas was dit niet het geval. Wat ik vooral niet begreep is dat data boven de if else wel gelogd kan worden. 
+Op dinsdag ben ik begonnen met het proberen te laten weergeven of een laadpaal beschikbaar is of niet. In eerste instantie heb ik de onderstaande code in de foreach gezet. Het leek mij logisch dat dit stukje zou werken, maar helaas was dit niet het geval. 
 
 ```js
 if (data.status == 'Occupied') {
@@ -184,6 +184,20 @@ if (data.status == 'Occupied') {
 	charger.classList.add('marker')
 }
 ```
+Door een beetje met console log te spelen kwam ik erachter dat data data[0].status wel gelogd werd in de console, maar data.status niet. Ik had hier in eerste instantie geen rekening mee gehouden omdat het if statement in een foreach staat. maar data[0].status is natuurlijk niet wat ik nodig heb, ik heb de informatie van alle laadpalen in de buurt nodig i.p.v. van één specifieke laadpaal. Danny wees mij op data.shift(). Data.shift() verwijderd het eerste object uit een array, maar omdat het in een foreach staat wordt deze functie uitgevoerd totdat de array leeg is. Door data.length > 0 toe te voegen zorg ik ervoor dat de functie alleen word uitgevoerd wanneer data bestaat. Wanneer de array dus uiteindelijk leeg is, stopt de functie met runnen.
+
+```js
+if (data.length > 0) { // if there is data then do...
+if (data[0].status == 'Occupied' || data[0].status == 'Unavailable' || data[0].status == 'Unknown') {
+	charger.classList.add('occupied')
+} else if (data[0].status == 'Available') {
+	charger.classList.add('marker')
+}
+}
+data.shift() // removes the first object out of an array
+```
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/occupiedCharger.png' width='250px' />
 
 
 
