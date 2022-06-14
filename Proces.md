@@ -199,7 +199,7 @@ data.shift() // removes the first object out of an array
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/occupiedCharger.png' width='250px' />
 
-Hierna heb ik het uiterlijk van de popup veranderd. Het zijn kleine aanpassingen die het naar mijn mening net wat mooier maken. Mijn doel was vooral om het pijltje dezelfde kleur te laten hebben als de popup zelf. Ik ben door inspect te gebruiken in de browser, erachter gekomen welke klas ik moest aanspreken om het uiterlijk van het pijltje aan te passen. De linker afbeelding is een foto van vóór de aanpassing en de rechter is een foto van na de aanpassing.
+Hierna heb ik het uiterlijk van de popup veranderd. Het zijn kleine aanpassingen die het naar mijn mening net wat mooier maken. Mijn doel was vooral om het pijltje dezelfde kleur te laten hebben als de popup zelf. Ik ben door inspect te gebruiken in de browser, erachter gekomen welke klas ik moest aanspreken om het uiterlijk van het pijltje aan te passen. De linker afbeelding is een foto van vóór de aanpassing en de rechter is een foto van na de aanpassing. Over hoe de inhoud wordt weergegeven binnen de popup ben ik nog niet tevreden.
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupBefore.png' width='200px' /><img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupAfter.png' width='200px' />
 
