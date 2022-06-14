@@ -175,6 +175,16 @@ Voordat ik de de schaal ben gaan maken heb ik de legenda 'afgemaakt'. ik heb de 
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popupNew.png' width='250px' />
 
+Op dinsdag ben ik begonnen met het proberen te laten weergeven of een laadpaal beschikbaar is of niet. In eerste instantie heb ik de onderstaande code in de foreach gezet. Het leek mij logisch dat dit stukje zou werken, maar helaas was dit niet het geval. Wat ik vooral niet begreep is dat data boven de if else wel gelogd kan worden. 
+
+```js
+if (data.status == 'Occupied') {
+	charger.classList.add('occupied')
+} else if (data.status == 'Available') {
+	charger.classList.add('marker')
+}
+```
+
 
 
 
