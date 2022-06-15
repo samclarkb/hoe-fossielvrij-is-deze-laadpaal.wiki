@@ -245,6 +245,30 @@ Na een tijdje kwam ik erachter dat ik de functie ook in de head moest toevoegen 
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/searchBar.png' width='300px' />
 
+Na een tijdje is het me ook gelukt om de locaties van de laadpalen weer te geven in een opgezocht gebied. Door gebruik te maken van geocoder.on('result') is het me gelukt om de coordinaten op te halen van de laadpalen van een opgezocht gebied. Geocoder.on('result') wordt uitgevoerd wanneer de user gebruikt maakt van de searchbar. Geocoder.on('result') heeft een event object en binnen dit object staan de coordinaten van het opgezochte gebied. Deze coordinaten stuur ik vervolgens door middel van een fetch naar de server. Onder deze fetch staat dan vervolgens weer dezelfde code die ik gebruikt heb voor het ophalen van de laadpalen binnen de locatie van de gebruiker.
+
+
+``` js
+geocoder.on('result', event => {
+	const long = event.result.center[0] 
+	const lat = event.result.center[1]
+	const data = { long, lat }
+
+	map.flyTo({
+		center: [long, lat],
+		speed: 1,
+	})
+
+	const options = {
+		method: 'POST',
+		headers: { 'Content-type': 'application/json' },
+		body: JSON.stringify(data),
+	}
+fetch('/', options)
+```
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/geocoderWorks.png' width='300px' />
+
 
 
 
