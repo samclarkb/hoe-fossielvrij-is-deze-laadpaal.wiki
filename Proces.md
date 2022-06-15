@@ -269,6 +269,25 @@ fetch('/', options)
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/geocoderWorks.png' width='300px' />
 
+Het is gelukt om een absolute schaal te maken.
+
+```js
+if (data.length > 0) {
+if (data[0].status == 'Occupied' || data[0].status == 'Unavailable' || data[0].status == 'Unknown') {
+charger.classList.add('occupied')
+} else if (data[0].status == 'Available' && data[0].sustain <= 125) {
+charger.classList.add('marker')
+} else if (data[0].status == 'Available' && data[0].sustain > 125 && data[0].sustain < 250) {
+charger.classList.add('markerOrange')
+} else if (data[0].status == 'Available' && data[0].sustain >= 250) {
+charger.classList.add('markerRed')
+}
+}
+```
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/absoluteSchaal.png' width='300px' />
+
+
 
 
 
