@@ -291,6 +291,11 @@ Tijdens de design review met Vasilis heb ik samen met hem besproken wat de beste
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/chargerNewImages.png' width='300px' />
 
 
+De absolute schaal heb ik al, dus de volgende stap is het maken van een relatieve schaal.
+
+Alleen het probleem is nu dat ik de laadpalen die undefined als uitstoot weergeven, mee worden genomen met de berekening.  Dit zorgt ervoor dat de het gemiddelde niet klopt. Ik moet dus een manier zin te vinden om de niet bruikbare data uit de berekening te halen. 
+
+
 
 
 
