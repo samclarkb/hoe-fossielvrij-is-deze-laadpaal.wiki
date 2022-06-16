@@ -247,7 +247,6 @@ Na een tijdje kwam ik erachter dat ik de functie ook in de head moest toevoegen 
 
 Na een tijdje is het me ook gelukt om de locaties van de laadpalen weer te geven in een opgezocht gebied. Door gebruik te maken van geocoder.on('result') is het me gelukt om de coordinaten op te halen van de laadpalen van een opgezocht gebied. Geocoder.on('result') wordt uitgevoerd wanneer de user gebruikt maakt van de searchbar. Geocoder.on('result') heeft een event object en binnen dit object staan de coordinaten van het opgezochte gebied. Deze coordinaten stuur ik vervolgens door middel van een fetch naar de server. Onder deze fetch staat dan vervolgens weer dezelfde code die ik gebruikt heb voor het ophalen van de laadpalen binnen de locatie van de gebruiker.
 
-
 ``` js
 geocoder.on('result', event => {
 	const long = event.result.center[0] 
@@ -269,7 +268,7 @@ fetch('/', options)
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/geocoderWorks.png' width='300px' />
 
-Het is gelukt om een absolute schaal te maken.
+Het is gelukt om een absolute schaal te maken. Op de server stuur ik de mate van duurzaamheid naar de client side Javascript. Vervolgens maak ik een absolute schaal door in de if else bepaalde kleuren toe te wijzen aan bepaalde mate van duurzaamheid.
 
 ```js
 if (data.length > 0) {
@@ -286,6 +285,10 @@ charger.classList.add('markerRed')
 ```
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/absoluteSchaal.png' width='300px' />
+
+Tijdens de design review met Vasilis heb ik samen met hem besproken wat de beste optie is om zowel een absolute schaal als relatieve schaal te implementeren in de applicatie. In eerste instantie had ik bedacht om een switch button te maken, zodat de gebruiker kan kiezen welke schaal hij/zij gebruikt. Vasilis kwam toen met het, in mijn ogen briljante, idee om icoontjes te ontwerpen die beide data in één keer laat zien. Zo sla je twee vliegen in een klap en voorkom je een extra interactie. Ik heb toen een ontwerp gemaakt waarbij de buitenste kleur van het icoontje staat voor de relatieve schaal en de binnenste kleur voor de absolute schaal. 
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/chargerNewImages.png' width='300px' />
 
 
 
