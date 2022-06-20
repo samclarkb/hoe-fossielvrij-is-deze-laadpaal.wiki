@@ -310,6 +310,14 @@ Ik ben begonnen met het maken van een landing pagina. Wanneer de gebruiker op 's
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/landingPage.png' width='300px' />
 
+Het volgend wat ik heb veranderd is wat extra context in de popup.
+
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/quiteSus.png' width='300px' height='325px'/><img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/unsus.png' width='300px' height='325px' />
+
+
+
+
 
 
 
