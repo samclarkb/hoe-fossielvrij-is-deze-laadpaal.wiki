@@ -296,6 +296,23 @@ De absolute schaal heb ik al, dus de volgende stap is het maken van een relatiev
 Alleen het probleem is nu dat ik de laadpalen die undefined als uitstoot weergeven, mee worden genomen met de berekening.  Dit zorgt ervoor dat de het gemiddelde niet klopt. Ik moet dus een manier zin te vinden om de niet bruikbare data uit de berekening te halen. 
 
 
+## Week 5
+Ik begon de laatste week met een gesprek samen met Koop. Hier hebben we besproken wat ik in de laatste week nog kan aanpassen/toevoegen om de app te optimaliseren. Hieronder even een opsomming van de dingen die ik deze week ga doen:
+
+- Landing pagina maken
+- Kleur en icoon van de laadpaal meegeven aan de popup
+- Red.me schrijven 
+- Intro tekst schrijven voor de legenda (context geven)
+- De laadpalen met 0 emission verwijderen uit de data.length
+- code comments toevoegen.
+
+Ik ben begonnen met het maken van een landing pagina. Wanneer de gebruiker op 'start now' drukt begint de app met laden. Koop gaf als advies om een landing pagina te maken. Zo geef je de gebruiker meer context en weet de gebruiker wat hij/zij mee bezig is.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/landingPage.png' width='300px' />
+
+
+
+
 
 
 
