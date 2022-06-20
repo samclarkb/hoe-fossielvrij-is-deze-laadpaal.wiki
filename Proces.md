@@ -310,10 +310,23 @@ Ik ben begonnen met het maken van een landing pagina. Wanneer de gebruiker op 's
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/landingPage.png' width='300px' />
 
-Het volgend wat ik heb veranderd is wat extra context in de popup.
-
+Het volgend wat ik heb veranderd is wat extra context in de popup. Zoals je in het onderstaande voorbeeld kunt zien wordt er een status van de laadpaal meegegeven aan de popup. Inplaats van één popup object heb ik nu drie verschillende objecten gemaakt met ieder een andere status. D.m.v. een if else statement voeg ik de status aan een bepaalde laadpaal toe.
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/quiteSus.png' width='300px' height='325px'/><img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/unsus.png' width='300px' height='325px' />
+
+```js
+if (data.sustain < 125) {
+geojson.features.push(stationData)
+} else if (data.sustain >= 125 && data.sustain <= 285) {
+geojson.features.push(stationData2)
+} else if (data.sustain >= 285) {
+geojson.features.push(stationData3)
+}
+```
+
+In het rechter voorbeeld van hierboven zie je dat de rechter popup een erg lang nummer achter de comma heeft staan. Ik heb de nummers achter de comma verwijderd, zodat het wat leesbaarder wordt. Ik heb dit gedaan door parseInt() te gebruiken. Deze Javascript methode haalt alles cijfer achter de comma weg.
+
+
 
 
 
