@@ -326,6 +326,10 @@ geojson.features.push(stationData3)
 
 In het rechter voorbeeld van hierboven zie je dat de rechter popup een erg lang nummer achter de comma heeft staan. Ik heb de nummers achter de comma verwijderd, zodat het wat leesbaarder wordt. Ik heb dit gedaan door parseInt() te gebruiken. Deze Javascript methode haalt alles cijfer achter de comma weg.
 
+Hierna heb ik de popup veranderd. Ik heb wat meer tekst toegevoegd, zodat de gebruiker weet waar ieder icoon betekent.
+
+<img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/finalPopup.png' width='300px' />
+
 
 
 
