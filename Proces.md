@@ -325,11 +325,11 @@ geojson.features.push(stationData3)
 ```
 
 In het rechter voorbeeld van hierboven zie je dat de rechter popup een erg lang nummer achter de comma heeft staan. Ik heb de nummers achter de comma verwijderd, zodat het wat leesbaarder wordt. Ik heb dit gedaan door parseInt() te gebruiken. Deze Javascript methode haalt alles cijfer achter de comma weg.
-
 Hierna heb ik de popup veranderd. Ik heb wat meer tekst toegevoegd, zodat de gebruiker weet waar ieder icoon betekent.
 
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/finalPopup.png' width='300px' />
 
+Om het gemiddelde te berekenen van de duurzaamheid heb ik de score van alle ingeladen laadpalen bij elkaar opgeteld. Vervolgens heb ik dat getal gedeeld door het aantal ingeladen laadpalen. het probleem met deze berekening is dat de laadpalen zonder duurzaamheid score ook in de berekening werden meegenomen. Hierdoor was het resultaat van mijn berekening onjuist. De onderstaande code zorgt ervoor dat alleen de laadpalen met een property _sustain_ worden toegevoegd aan de array met alle objecten. vervolgens deel ik de score niet door data.length, maar door newLength.length.
 
 ```js
 const newLength = data.filter(d => {
