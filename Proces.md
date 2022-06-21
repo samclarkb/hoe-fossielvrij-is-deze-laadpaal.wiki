@@ -331,6 +331,16 @@ Hierna heb ik de popup veranderd. Ik heb wat meer tekst toegevoegd, zodat de geb
 <img src='https://github.com/samclarkb/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/finalPopup.png' width='300px' />
 
 
+```js
+const newLength = data.filter(d => {
+if ('sustain' in d) {
+console.log(d)
+return d
+}
+})
+```
+
+
 
 
 
